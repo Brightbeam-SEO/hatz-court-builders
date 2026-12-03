@@ -26,6 +26,13 @@ const GILBERT_CHILD_SLUGS = new Set([
   "bocce-court-installation-gilbert-az",
   "padel-court-builder-gilbert-az",
 ]);
+const GLENDALE_CHILD_SLUGS = new Set([
+  "basketball-court-builder-glendale-az",
+  "tennis-court-construction-glendale-az",
+  "pickleball-court-installation-glendale-az",
+  "padel-court-builder-glendale-az",
+  "bocce-court-installation-glendale-az",
+]);
 const CHANDLER_CHILD_SLUGS = new Set([
   "basketball-court-builder-chandler-az",
   "tennis-court-builder-chandler-az",
@@ -69,6 +76,9 @@ export function getPropertyManagementServiceSidebarLinks(currentSlug: string) {
       if (CHANDLER_CHILD_SLUGS.has(currentSlug)) {
         return link.slug === "court-builder-chandler-az" || CHANDLER_CHILD_SLUGS.has(link.slug);
       }
+      if (GLENDALE_CHILD_SLUGS.has(currentSlug)) {
+        return link.slug === "court-builder-glendale-az" || GLENDALE_CHILD_SLUGS.has(link.slug);
+      }
       if (isIdahoCityPage && !isArizonaPage) {
         return (
           link.slug === "court-builders-boise-id" ||
@@ -103,6 +113,11 @@ export function getPropertyManagementServiceSidebarLinks(currentSlug: string) {
       const currentIsChandlerHubOrChild =
         currentSlug === "court-builder-chandler-az" || CHANDLER_CHILD_SLUGS.has(currentSlug);
       if (CHANDLER_CHILD_SLUGS.has(link.slug) && !currentIsChandlerHubOrChild) {
+        return false;
+      }
+      const currentIsGlendaleHubOrChild =
+        currentSlug === "court-builder-glendale-az" || GLENDALE_CHILD_SLUGS.has(currentSlug);
+      if (GLENDALE_CHILD_SLUGS.has(link.slug) && !currentIsGlendaleHubOrChild) {
         return false;
       }
       return true;

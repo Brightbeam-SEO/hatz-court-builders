@@ -1,6 +1,6 @@
 Best Court Builder Glendale, AZ.
 
-![Glendale multi-sport court design](/images/hcb/outdoor-multi-court-acrylic-surfacing-boise-id-hatz-court-builders.jpg)
+![Glendale multi-use court design](/images/hcb/outdoor-multi-court-acrylic-surfacing-boise-id-hatz-court-builders.jpg)
 
 Glendale courts must be planned for high heat, hard use, and seasonal rain runoff. Property owners who research [court builders Scottsdale AZ](/) often want that same durable design-build approach for Glendale projects.
 
@@ -12,6 +12,11 @@ Glendale courts must be planned for high heat, hard use, and seasonal rain runof
 - Resurface and recoat
 - Game equipment
 - Acrylic, hardwood, and modular systems
+- [Basketball court builder in Glendale](/basketball-court-builder-glendale-az/) for home and school courts.
+- [Tennis court construction in Glendale](/tennis-court-construction-glendale-az/) for private and club courts.
+- [Pickleball court installation in Glendale](/pickleball-court-installation-glendale-az/) for backyards and HOAs.
+- [Padel court builder in Glendale](/padel-court-builder-glendale-az/) for enclosed padel courts.
+- [Bocce court installation in Glendale](/bocce-court-installation-glendale-az/) for backyard and park play.
 
 ## Areas We Serve in Glendale
 

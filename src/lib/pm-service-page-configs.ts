@@ -2749,48 +2749,51 @@ export const PM_RACQUETBALL_COURTS_CHANDLER_AZ_CONFIG = courtBuilderCityConfig({
   stateName: "Arizona",
   serviceName: "Racquetball Courts Chandler AZ",
   heroTitle: "Racquetball Courts Chandler, AZ",
-  heroSubtitle:
-    "Racquetball court planning for Chandler homes, clubs, and facilities, with indoor sports flooring, hardwood, acrylic options, and design-build support.",
-  metaTitle: "Racquetball Court Construction Chandler, AZ | Indoor Courts",
-  metaDescription:
-    "Build a dedicated racquetball court in Chandler, AZ, for your home, club or training facility. Explore indoor flooring, court striping and custom design.",
-  faqHeading: "Racquetball Courts Chandler AZ Questions",
+  heroSubtitle: "Dedicated Racquetball Facilities for Chandler Homes and Recreation Centers",
+  metaTitle: "Racquetball Courts Chandler AZ | Custom Court Builders | Hatz",
+  metaDescription: "Planning racquetball courts in Chandler, AZ? Hatz Court Builders offers custom athletic court design, flooring, construction, and renovations. Contact us today!",
+  faqHeading: "Racquetball Courts in Chandler: Questions About Construction and Renovation",
   heroImageFragment: "indoor hardwood basketball court gym interior",
   faqItems: [
     {
-      question: "Do you build racquetball courts in Chandler, AZ?",
+      question: "What are the official dimensions of a racquetball court?",
       answer:
-        "Yes. Hatz Court Builders plans racquetball courts for homes, clubs, and commercial recreation spaces as part of our sports construction work.",
+        "A standard racquetball court measures 20 feet wide, 40 feet long, and 20 feet high. These dimensions apply to the enclosed playing area. Additional building space may be necessary for access and other facility features.",
     },
     {
-      question: "What surfaces can work for an indoor racquetball court?",
+      question: "Can racquetball courts be built on residential properties in Chandler?",
       answer:
-        "Hardwood and other indoor sports flooring systems are common choices. Acrylic hard surfaces can also fit some room plans.",
+        "Hatz Court Builders provides residential and commercial athletic construction services. A residential racquetball project would need a suitable enclosed area with the required dimensions and playing features. The feasibility depends on the property and proposed building space.",
     },
     {
-      question: "Can you convert an existing room into a racquetball court?",
+      question: "What flooring material is commonly used for indoor racquetball?",
       answer:
-        "Often yes. We review the room size, access, flooring needs, lighting, and layout before recommending a plan.",
+        "Hardwood is a common choice for indoor racquetball courts. Other flooring systems may be evaluated, but the selected material must provide appropriate playing characteristics for the sport and meet the facility's construction requirements.",
     },
     {
-      question: "Do you work with residential and commercial clients?",
+      question: "Can an existing racquetball court be renovated?",
       answer:
-        "Yes. We serve homeowners, clubs, schools, and commercial facilities across Chandler and nearby Maricopa County cities.",
+        "Yes. Hatz Court Builders provides athletic court repairs and renovations. Depending on the existing court's condition, a project may involve flooring improvements, updated markings, or other applicable construction work.",
     },
     {
-      question: "Can a racquetball project include lighting and striping?",
+      question: "Does a racquetball court need special lighting?",
       answer:
-        "Yes. Lighting and court striping are part of many indoor court projects so the room plays clearly and safely.",
+        "Racquetball courts need suitable lighting so players can follow the ball across the enclosed playing area. Lighting placement and brightness should support visibility while limiting glare. The design depends on the facility and applicable requirements.",
     },
     {
-      question: "How do I get a free quote for racquetball courts in Chandler?",
+      question: "Can a racquetball facility include basketball or pickleball courts?",
       answer:
-        "Call (208) 979-0002 or contact us online with your address and space details. We will review options and send a free quote.",
+        "Yes. Hatz Court Builders constructs several types of athletic courts, including basketball, pickleball, tennis, and multi-use playing areas. These can be planned as separate recreational spaces within a larger facility when the property has suitable room.",
     },
     {
-      question: "What nearby areas do you serve?",
+      question: "How much does racquetball court construction cost in Chandler?",
       answer:
-        "Besides Chandler, we serve Gilbert, Mesa, Tempe, Phoenix, Scottsdale, and other Maricopa County locations.",
+        "The cost depends on whether the project involves a new court or renovation, the available building space, flooring materials, enclosure requirements, and additional features. Contact Hatz Court Builders to discuss the proposed scope and construction needs.",
+    },
+    {
+      question: "Does Hatz Court Builders serve racquetball projects outside Chandler?",
+      answer:
+        "Yes. Our Arizona service area includes Scottsdale, Phoenix, Mesa, Gilbert, Fountain Hills, Tempe, and nearby Maricopa County communities.",
     },
   ],
 });
@@ -2878,6 +2881,273 @@ export const PM_COURT_BUILDER_GLENDALE_AZ_CONFIG = courtBuilderCityConfig({
       question: "Can an older court be converted for pickleball or another sport?",
       answer:
         "Yes, many older courts can be updated through court restoration, layout updates, resurfacing, and court conversions. A tennis court, basketball area, or worn multi-use court may be changed to better support pickleball or shared play. The first step is checking the surface, size, and base condition.",
+    },
+  ],
+});
+
+export const PM_BASKETBALL_COURT_BUILDER_GLENDALE_AZ_CONFIG = courtBuilderCityConfig({
+  slug: "basketball-court-builder-glendale-az",
+  cityName: "Glendale",
+  stateName: "Arizona",
+  serviceName: "Basketball Court Builder Glendale",
+  heroTitle: "Basketball Court Builder Glendale, AZ",
+  heroSubtitle: "A Basketball Court Built for Your Glendale Home or Facility",
+  metaTitle: "Basketball Court Builder Glendale AZ | Custom Courts | Hatz",
+  metaDescription: "Need a basketball court builder in Glendale, AZ? We build custom backyard, school, and commercial basketball courts with multiple surface options. Contact us today!",
+  heroImageFragment: "backyard green tan basketball half court",
+  faqHeading: "Glendale Basketball Court Questions to Answer Before Construction",
+  faqItems: [
+    {
+      question: "How big should a backyard basketball court be in Glendale?",
+      answer:
+        "The size depends on your available space and how you plan to use the court. A full-size NBA basketball court measures 94 by 50 feet, but many residential properties use half-court or smaller custom layouts. You should also allow room beyond the playing boundaries.",
+    },
+    {
+      question: "What surface works well for an outdoor basketball court in Arizona?",
+      answer:
+        "Acrylic coatings over suitable asphalt or concrete bases are a common choice for outdoor basketball courts. Cushioned acrylic and modular flooring are other available options. The right material depends on the intended use, playing preferences, site conditions, and maintenance requirements.",
+    },
+    {
+      question: "Can Hatz Court Builders install a basketball court on an uneven property?",
+      answer:
+        "Some uneven properties can accommodate basketball courts after suitable grading and site preparation. The necessary work depends on the slope, ground conditions, and planned court dimensions. Hatz Court Builders provides full site preparation as part of its athletic construction services.",
+    },
+    {
+      question: "How much does it cost to build a basketball court in Glendale, AZ?",
+      answer:
+        "Basketball court construction costs vary based on court size, site preparation, base materials, surface systems, and additional features. A backyard half-court may involve a different scope of work from a full-size commercial installation. Contact Hatz Court Builders to discuss your specific project requirements.",
+    },
+    {
+      question: "Can an existing concrete area be converted into a basketball court?",
+      answer:
+        "An existing concrete area may be suitable for basketball court conversion if the dimensions, base condition, drainage, and surface requirements are appropriate. Damaged or uneven pavement may need repairs before athletic flooring or coatings can be installed.",
+    },
+    {
+      question: "Can you add pickleball lines to a backyard basketball court?",
+      answer:
+        "Yes. A basketball court may be designed to accommodate pickleball when the dimensions, equipment, and playing markings support both activities. Multi-use layouts can help homeowners and recreational facilities make better use of one playing area.",
+    },
+    {
+      question: "Do you build basketball courts for schools and residential communities in Glendale?",
+      answer:
+        "Yes. Hatz Court Builders provides commercial and residential basketball court construction. Our services are available for schools, parks, neighborhood recreational properties, and other facilities that need dedicated athletic spaces.",
+    },
+    {
+      question: "Does Hatz Court Builders offer basketball court repairs and resurfacing?",
+      answer:
+        "Yes. We provide court resurfacing, repairs, and renovations. The appropriate improvements depend on the condition of the existing pavement, playing surface, and foundation. Some courts may only need surface work, while others require more extensive repairs.",
+    },
+  ],
+});
+
+export const PM_TENNIS_COURT_CONSTRUCTION_GLENDALE_AZ_CONFIG = courtBuilderCityConfig({
+  slug: "tennis-court-construction-glendale-az",
+  cityName: "Glendale",
+  stateName: "Arizona",
+  serviceName: "Tennis Court Construction Glendale",
+  heroTitle: "Tennis Court Construction Glendale, AZ",
+  heroSubtitle: "Bring a New Tennis Playing Experience to Your Glendale Property",
+  metaTitle: "Tennis Court Construction Glendale AZ | Custom Courts | Hatz",
+  metaDescription: "Need tennis court construction in Glendale, AZ? We build custom tennis courts with acrylic and cushioned surfaces for homes and facilities. Contact us today!",
+  heroImageFragment: "tennis court resurface blue and green acrylic",
+  faqHeading: "Glendale Tennis Court FAQs: What to Know Before Breaking Ground",
+  faqItems: [
+    {
+      question: "How much space do I need to build a tennis court in Glendale?",
+      answer:
+        "A regulation doubles tennis court measures 78 feet long and 36 feet wide. However, additional space is needed outside the playing boundaries. An overall area of approximately 60 by 120 feet is commonly recommended for a full-size court with surrounding clearance.",
+    },
+    {
+      question: "What is the best surface for an outdoor tennis court in Arizona?",
+      answer:
+        "Standard acrylic over a suitable asphalt or concrete base is a common option for outdoor tennis courts. Cushioned acrylic offers another playing experience, while certain modular systems may also be considered. The best choice depends on your preferences, site conditions, and maintenance needs.",
+    },
+    {
+      question: "Can Hatz Court Builders construct a tennis court on uneven land?",
+      answer:
+        "Some uneven properties can accommodate tennis courts after suitable grading and site preparation. The amount of groundwork depends on the existing slope, ground conditions, drainage needs, and planned court dimensions.",
+    },
+    {
+      question: "How much does tennis court construction cost in Glendale, AZ?",
+      answer:
+        "The cost depends on the size of the court, site preparation, foundation materials, selected playing surface, and additional features. Projects requiring substantial grading, fencing, lighting, or other construction work may have higher costs. Contact Hatz Court Builders to discuss your project's specific requirements.",
+    },
+    {
+      question: "Can an existing tennis court be resurfaced instead of rebuilt?",
+      answer:
+        "Yes, when the existing court foundation is in suitable condition. Resurfacing can renew worn coatings and playing lines, but major structural cracks, settlement, or drainage problems may require additional repairs. Hatz Court Builders provides resurfacing and renovation services.",
+    },
+    {
+      question: "Is it possible to use a tennis court for pickleball?",
+      answer:
+        "Yes. Some tennis courts can accommodate pickleball markings and equipment when the available playing space and layout are suitable. Hatz Court Builders offers multi-use court construction, renovations, and custom striping.",
+    },
+    {
+      question: "Do you build tennis courts for schools and recreational facilities in Glendale?",
+      answer:
+        "Yes. We provide commercial tennis court construction for schools, parks, residential communities, and recreational properties. Projects can include individual tennis courts, multiple playing areas, fencing, lighting, and additional athletic features.",
+    },
+    {
+      question: "How do I choose a tennis court contractor in Glendale?",
+      answer:
+        "Look for a contractor who can discuss court dimensions, ground preparation, surface materials, drainage, and the additional features your property needs. Hatz Court Builders provides full design-build services and multiple surface systems for residential and commercial tennis projects.",
+    },
+  ],
+});
+
+export const PM_PICKLEBALL_COURT_INSTALLATION_GLENDALE_AZ_CONFIG = courtBuilderCityConfig({
+  slug: "pickleball-court-installation-glendale-az",
+  cityName: "Glendale",
+  stateName: "Arizona",
+  serviceName: "Pickleball Court Installation Glendale",
+  heroTitle: "Pickleball Court Installation Glendale, AZ",
+  heroSubtitle: "Your Own Pickleball Court, Built for Life in Glendale",
+  metaTitle: "Pickleball Court Installation Glendale AZ | Custom Courts | Hatz",
+  metaDescription: "Need pickleball court installation in Glendale, AZ? We build custom acrylic, cushioned, and backyard pickleball courts for homes and facilities. Contact us!",
+  heroImageFragment: "backyard pickleball court pool patio residential",
+  faqHeading: "Glendale Pickleball Court FAQs: Space, Surfaces, and Installation",
+  faqItems: [
+    {
+      question: "How much space do I need for a backyard pickleball court in Glendale?",
+      answer:
+        "The regulation playing area measures 20 by 44 feet. However, additional space is needed around the boundaries for player movement. A minimum overall playing area of 30 by 60 feet is commonly recommended, with 34 by 64 feet offering more room.",
+    },
+    {
+      question: "Can Hatz Court Builders install a pickleball court over existing concrete?",
+      answer:
+        "An existing concrete surface may be suitable if it has the right dimensions, condition, slope, and drainage. Cracks, uneven areas, or structural problems may need repairs before a court surface can be installed.",
+    },
+    {
+      question: "What is the best pickleball court surface for Arizona weather?",
+      answer:
+        "Acrylic over a properly prepared asphalt or concrete base is a common outdoor option. Cushioned acrylic and suitable modular systems are also available. The preferred surface depends on the expected use, playing preferences, material requirements, and site conditions.",
+    },
+    {
+      question: "How much does pickleball court installation cost in Glendale, AZ?",
+      answer:
+        "The cost depends on the court size, ground preparation, foundation materials, surface system, and additional features. New installations requiring grading or a concrete base may involve more construction work than resurfacing an existing suitable court. Contact Hatz Court Builders to discuss your project.",
+    },
+    {
+      question: "Can a tennis court be converted into pickleball courts?",
+      answer:
+        "Some tennis courts can accommodate pickleball markings or multiple pickleball playing areas, depending on their dimensions and surrounding clearance. Hatz Court Builders provides court renovations, resurfacing, and custom striping for applicable conversion projects.",
+    },
+    {
+      question: "Can I include lighting and fencing in my pickleball court project?",
+      answer:
+        "Yes. Hatz Court Builders provides court lighting and fencing. These features can be discussed during new construction or as part of improvements to an existing recreational area.",
+    },
+    {
+      question: "Do you install pickleball courts for Glendale schools and residential communities?",
+      answer:
+        "Yes. We provide commercial and residential pickleball court construction, including projects for schools, parks, neighborhood communities, and recreational facilities. Projects can include individual courts or multiple playing areas.",
+    },
+    {
+      question: "Do pickleball courts need maintenance after installation?",
+      answer:
+        "Yes. Outdoor courts benefit from regular cleaning, inspections, and prompt attention to surface damage. Maintenance requirements depend on the selected flooring system, local conditions, and frequency of use. Acrylic and modular surfaces may have different care needs.",
+    },
+  ],
+});
+
+export const PM_PADEL_COURT_BUILDER_GLENDALE_AZ_CONFIG = courtBuilderCityConfig({
+  slug: "padel-court-builder-glendale-az",
+  cityName: "Glendale",
+  stateName: "Arizona",
+  serviceName: "Padel Court Builder Glendale",
+  heroTitle: "Padel Court Builder Glendale, AZ",
+  heroSubtitle: "Bring a New Racket Sport to Your Glendale Property",
+  metaTitle: "Padel Court Builder Glendale AZ | Custom Padel Courts | Hatz",
+  metaDescription: "Looking for a padel court builder in Glendale, AZ? We design and install custom padel courts for homes, clubs, and recreational facilities. Contact us today!",
+  heroImageFragment: "outdoor multi court acrylic surfacing pickleball basketball tennis",
+  faqHeading: "Glendale Padel Court FAQs: What to Know Before Installation",
+  faqItems: [
+    {
+      question: "How much room is needed for a padel court in Glendale?",
+      answer:
+        "A regulation doubles padel court measures 20 meters long and 10 meters wide. The property also needs enough space for the enclosure, court access, and any additional facility requirements. The available area should be reviewed before finalizing the design.",
+    },
+    {
+      question: "Can Hatz Court Builders install a padel court in a residential backyard?",
+      answer:
+        "Yes. Hatz Court Builders provides residential athletic court construction, including padel projects. A backyard installation depends on whether the property can accommodate the playing area, enclosure, foundation, and required access.",
+    },
+    {
+      question: "What type of surface is commonly used for outdoor padel courts?",
+      answer:
+        "Synthetic turf is commonly used for padel courts. The selected product should be designed for the sport and provide suitable playing characteristics. Surface specifications, base requirements, and maintenance needs should be reviewed when planning the project.",
+    },
+    {
+      question: "Does a padel court need glass walls and fencing?",
+      answer:
+        "Standard padel courts use an enclosure with playing walls and fencing. These components are part of the game because balls can rebound from the walls during rallies. The exact enclosure requirements depend on the selected court design and applicable standards.",
+    },
+    {
+      question: "Can a tennis court be converted into a padel court?",
+      answer:
+        "An existing tennis court area may be considered for padel construction if the available space and base conditions are suitable. However, padel requires a different layout and an enclosed playing area. A conversion may involve additional foundation and structural work rather than simply changing the surface markings.",
+    },
+    {
+      question: "How much does padel court installation cost in Glendale, AZ?",
+      answer:
+        "Costs depend on site preparation, the foundation, playing surface, enclosure system, lighting, and other construction requirements. A project involving extensive grading or several courts may require more work than a single installation on a prepared site. Contact Hatz Court Builders to discuss your project's scope.",
+    },
+    {
+      question: "Can padel courts be built for clubs and commercial recreational properties?",
+      answer:
+        "Yes. Hatz Court Builders provides commercial athletic court construction for recreational facilities, schools, parks, and other properties. Projects can include dedicated padel courts and additional playing areas for other sports.",
+    },
+    {
+      question: "Can outdoor padel courts be used during Glendale's summer months?",
+      answer:
+        "Outdoor padel courts can be used throughout the year when conditions are suitable, but Glendale's high summer temperatures should be taken seriously. Property owners may consider lighting for evening play and should plan around safe outdoor activity during extreme heat.",
+    },
+  ],
+});
+
+export const PM_BOCCE_COURT_INSTALLATION_GLENDALE_AZ_CONFIG = courtBuilderCityConfig({
+  slug: "bocce-court-installation-glendale-az",
+  cityName: "Glendale",
+  stateName: "Arizona",
+  serviceName: "Bocce Court Installation Glendale",
+  heroTitle: "Bocce Court Installation Glendale, AZ",
+  heroSubtitle:
+    "Level bocce courts for Glendale backyards, parks, and community gathering spots.",
+  metaTitle: "Bocce Court Installation Glendale, AZ | Custom Courts | Hatz",
+  metaDescription:
+    "Bocce court installation in Glendale, AZ for backyards, parks, and gathering spots. We plan the base, borders, and surface. Call (208) 979-0002.",
+  heroImageFragment: "community park pickleball tennis basketball",
+  faqHeading: "Bocce Court Installation Glendale, AZ FAQs",
+  faqItems: [
+    {
+      question: "Do you install bocce courts in Glendale?",
+      answer:
+        "Yes. We handle bocce court installation for Glendale homes, parks, HOAs, and other gathering places.",
+    },
+    {
+      question: "Does a home bocce court have to be tournament size?",
+      answer:
+        "No. Many backyard lanes are shorter or narrower than a big tournament court. The lane still needs to be level and consistent.",
+    },
+    {
+      question: "What matters most on a Glendale bocce court?",
+      answer:
+        "A level base, tight borders, and drainage that keeps sprinklers and monsoon water off the lane.",
+    },
+    {
+      question: "Can bocce sit next to a pool or patio?",
+      answer:
+        "Yes, if there is room to stand and play, and if water from the pool and irrigation is kept off the lane.",
+    },
+    {
+      question: "Do you repair uneven bocce courts?",
+      answer:
+        "Yes. We can renovate a lane that has shifted, lost its borders, or stopped rolling true.",
+    },
+    {
+      question: "How do I ask about bocce court installation?",
+      answer:
+        "Call (208) 979-0002 or email info@hatzcourtbuilders.com. We are open 24/7. Photos of the yard are a helpful start.",
     },
   ],
 });

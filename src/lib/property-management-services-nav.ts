@@ -38,6 +38,11 @@ export const PROPERTY_MANAGEMENT_SERVICE_SLUGS = [
   "bocce-court-builder-chandler-az",
   "racquetball-courts-chandler-az",
   "court-builder-glendale-az",
+  "basketball-court-builder-glendale-az",
+  "tennis-court-construction-glendale-az",
+  "pickleball-court-installation-glendale-az",
+  "padel-court-builder-glendale-az",
+  "bocce-court-installation-glendale-az",
   "court-builder-peoria-az",
   "court-builder-tempe-az",
 ] as const;
@@ -81,6 +86,11 @@ const SERVICE_LABELS: Record<PropertyManagementServiceSlug, string> = {
   "bocce-court-builder-chandler-az": "Bocce Court Builder Chandler, AZ",
   "racquetball-courts-chandler-az": "Racquetball Courts Chandler, AZ",
   "court-builder-glendale-az": "Court Builder Glendale, AZ",
+  "basketball-court-builder-glendale-az": "Basketball Court Builder Glendale, AZ",
+  "tennis-court-construction-glendale-az": "Tennis Court Construction Glendale, AZ",
+  "pickleball-court-installation-glendale-az": "Pickleball Court Installation Glendale, AZ",
+  "padel-court-builder-glendale-az": "Padel Court Builder Glendale, AZ",
+  "bocce-court-installation-glendale-az": "Bocce Court Installation Glendale, AZ",
   "court-builder-peoria-az": "Court Builder Peoria, AZ",
   "court-builder-tempe-az": "Court Builder Tempe, AZ",
 };
