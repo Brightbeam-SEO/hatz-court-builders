@@ -3,6 +3,7 @@ import { googleMapsAreaEmbedSrc } from "@/lib/maps-embed";
 import { gpmPick } from "@/lib/gpm-pick-gallery";
 import { insertPmPricingFaqsAfterFirst } from "@/lib/pm-pricing-faq-items";
 import { PROPERTY_MANAGEMENT_SERVICE_HIGHLIGHTS } from "@/lib/property-management-service-highlights";
+import { CITY_SERVICE_SECTION_COPY } from "@/lib/city-service-section-copy";
 import { getServiceGallerySection } from "@/lib/service-gallery-images";
 import type { TreasureValleyFaqItem, TreasureValleyPressurePageConfig } from "@/lib/treasure-valley-pressure-page-config";
 
@@ -187,11 +188,24 @@ function courtBuilderCityConfig(input: {
         }
     : undefined;
   const nearbyRegion = isArizona ? "Phoenix-area" : "Treasure Valley";
+  const sectionCopy = CITY_SERVICE_SECTION_COPY[input.slug];
   return {
     ...baseConfig,
-    gallerySection,
-    homeContactHeading: `Talk With Top Rated Court Builders in ${input.cityName}, ${stateAbbr}`,
-    homeContactSubtext: `Our court builders serving ${input.cityName} and nearby ${nearbyRegion} communities will help you review your space, surface options, and next steps.`,
+    gallerySection:
+      gallerySection && sectionCopy
+        ? {
+            ...gallerySection,
+            heading: sectionCopy.galleryHeading,
+            subheading: sectionCopy.gallerySubheading,
+          }
+        : gallerySection,
+    testimonialsSectionHeading: sectionCopy?.testimonialsHeading ?? baseConfig.testimonialsSectionHeading,
+    bottomContactSubtext: sectionCopy?.testimonialsSubtext ?? baseConfig.bottomContactSubtext,
+    homeContactHeading:
+      sectionCopy?.contactHeading ?? `Talk With Top Rated Court Builders in ${input.cityName}, ${stateAbbr}`,
+    homeContactSubtext:
+      sectionCopy?.contactSubtext ??
+      `Our court builders serving ${input.cityName} and nearby ${nearbyRegion} communities will help you review your space, surface options, and next steps.`,
     cityName: input.cityName,
     mapIframeTitle: `Map — ${input.cityName}, ${stateName}`,
     mapEmbedSrc: googleMapsAreaEmbedSrc(`${input.cityName}, ${stateName}`),

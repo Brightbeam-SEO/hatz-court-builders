@@ -1,5 +1,5 @@
 import { PageHeroCtaButtons } from "@/components/layout/page-hero-cta-buttons";
-import InteractiveBentoGallery, { type MediaItemType } from "@/components/ui/interactive-bento-gallery";
+import { ServicePageBentoGallery } from "@/components/landing/service-page-bento-gallery";
 import type { PropertyGalleryImage } from "@/lib/property-management-gallery-section";
 
 export function PropertyManagementGallerySection({
@@ -16,22 +16,6 @@ export function PropertyManagementGallerySection({
   className?: string;
 }) {
   if (images.length === 0) return null;
-  const spans = [
-    "md:col-span-1 md:row-span-3 sm:col-span-1 sm:row-span-2",
-    "md:col-span-2 md:row-span-2 col-span-1 sm:col-span-2 sm:row-span-2",
-    "md:col-span-1 md:row-span-3 sm:col-span-2 sm:row-span-2",
-    "md:col-span-2 md:row-span-2 sm:col-span-1 sm:row-span-2",
-    "md:col-span-1 md:row-span-1 md:col-start-4 md:row-start-4",
-    "md:col-span-1 md:row-span-1 md:col-start-1 md:row-start-4",
-  ] as const;
-  const mediaItems: MediaItemType[] = images.slice(0, spans.length).map((img, idx) => ({
-    id: idx + 1,
-    type: "image",
-    title: `Court Project ${idx + 1}`,
-    desc: img.alt,
-    url: img.src,
-    span: spans[idx % spans.length],
-  }));
 
   return (
     <section
@@ -60,11 +44,7 @@ export function PropertyManagementGallerySection({
             />
           </div>
 
-          <InteractiveBentoGallery
-            mediaItems={mediaItems}
-            showHeader={false}
-            className="w-full max-w-none px-0 py-0 [&_.grid]:auto-rows-[140px]"
-          />
+          <ServicePageBentoGallery images={images} />
         </div>
       </div>
     </section>
